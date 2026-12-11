@@ -58,6 +58,11 @@ TERCEIROS = [
     {"nome": "Nature's Compass", "arquivo": "NaturesCompass-1.21.1-3.4.0-neoforge.jar", "prefixo": "NaturesCompass-",
      "url": "https://cdn.modrinth.com/data/fPetb5Kh/versions/nFniEtJV/NaturesCompass-1.21.1-3.4.0-neoforge.jar",
      "sha256": "0e249ac11b2f916c5570d9679e188da652fa5664ba9cdb7be5dc9ff69497539c"},
+    # Pedido do Guilherme (11/12/2026): Farmer's Delight na instancia das racas (so ele, sem os addons).
+    # Mesmo jar do Boogaloo Piculica; o Modrinth achou pelo sha1, entao e o mesmo arquivo.
+    {"nome": "Farmer's Delight", "arquivo": "FarmersDelight-1.21.1-1.3.4.jar", "prefixo": "FarmersDelight-",
+     "url": "https://cdn.modrinth.com/data/R2OftAxM/versions/XTVZDOol/FarmersDelight-1.21.1-1.3.4.jar",
+     "sha256": "139ad7696462c89c03eea463f805abffa552526c5dadaadae221dd9624cb197c"},
 ]
 
 # Prefixos que os amigos devem tirar (ficam .jar.antigo). Editavel.
