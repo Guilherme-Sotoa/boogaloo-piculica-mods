@@ -48,6 +48,34 @@ function JarsDoMod($pasta, $prefixo, $exigirNumero) {
     return $achados
 }
 
+# Tira itens de uma lista de um arquivo .toml de config (ex.: traitUnlockAdvancements = ["a=b", "c=d"]).
+# So mexe na linha da chave; guarda o original como "<arquivo>.antigo" antes de gravar.
+# Devolve: 'ausente' (arquivo nao existe), 'sem-chave', 'em-dia' ou a lista dos itens tirados.
+function TirarDaLista($arquivo, $chave, $prefixos) {
+    if (-not (Test-Path -LiteralPath $arquivo)) { return 'ausente' }
+    $utf8 = New-Object Text.UTF8Encoding $false
+    $texto = [IO.File]::ReadAllText($arquivo, $utf8)
+    $padrao = '(?m)^([ \t]*' + [Regex]::Escape($chave) + '[ \t]*=[ \t]*\[)([^\]\r\n]*)(\])'
+    $m = [Regex]::Match($texto, $padrao)
+    if (-not $m.Success) { return 'sem-chave' }
+    $itens = @([Regex]::Matches($m.Groups[2].Value, '"((?:[^"\\]|\\.)*)"') | ForEach-Object { $_.Groups[1].Value })
+    $fica = @(); $tirados = @()
+    foreach ($i in $itens) {
+        $sai = $false
+        foreach ($p in $prefixos) { if ($i.StartsWith($p, [StringComparison]::OrdinalIgnoreCase)) { $sai = $true } }
+        if ($sai) { $tirados += $i } else { $fica += $i }
+    }
+    if ($tirados.Count -eq 0) { return 'em-dia' }
+    $lista = ($fica | ForEach-Object { '"' + $_ + '"' }) -join ', '
+    $novo = $texto.Substring(0, $m.Index) + $m.Groups[1].Value + $lista + $m.Groups[3].Value + $texto.Substring($m.Index + $m.Length)
+    $copia = $arquivo + '.antigo'
+    $n = 2
+    while (Test-Path -LiteralPath $copia) { $copia = $arquivo + '.antigo' + $n; $n++ }
+    Copy-Item -LiteralPath $arquivo -Destination $copia
+    [IO.File]::WriteAllText($arquivo, $novo, $utf8)
+    return ,$tirados
+}
+
 Write-Host '=============================================' -ForegroundColor Cyan
 Write-Host '  Atualizador dos mods do Boogaloo Piculica' -ForegroundColor Cyan
 Write-Host '=============================================' -ForegroundColor Cyan
@@ -175,11 +203,36 @@ try {
         }
     }
 
-    # 6. Resumo
+    # 6. Configs (ex.: liberar um traco do Morph). Arquivo ausente nao e erro: o pack pode nao ter o mod.
+    $ajustados = @()
+    if ($man.configs) {
+        Titulo 'Conferindo as configs...'
+        $raizInst = Split-Path $pastaMods -Parent
+        foreach ($c in $man.configs) {
+            $nome = $c.nome
+            try {
+                $r = TirarDaLista (Join-Path $raizInst $c.arquivo) $c.chave @($c.tirar)
+                if ($r -is [string] -and $r -eq 'ausente') { Aviso ($nome + ': ' + $c.arquivo + ' nao existe nesta instalacao, nada a fazer') }
+                elseif ($r -is [string] -and $r -eq 'sem-chave') { Aviso ($nome + ': nao achei ' + $c.chave + ' em ' + $c.arquivo + ', nada mexido') }
+                elseif ($r -is [string] -and $r -eq 'em-dia') { Ok ($nome + ': ja em dia') }
+                else {
+                    Ok ($nome + ': feito (tirado ' + (@($r) -join ', ') + '; copia do original: ' + (Split-Path $c.arquivo -Leaf) + '.antigo)')
+                    if ($c.mensagem) { Write-Host ('       ' + $c.mensagem) }
+                    $ajustados += $nome
+                }
+            } catch {
+                Erro ($nome + ': deu erro: ' + $_.Exception.Message)
+                $erros += $nome
+            }
+        }
+    }
+
+    # 7. Resumo
     Titulo 'Resumo'
     Write-Host ('  Atualizados: ' + $atualizados.Count + $(if ($atualizados.Count) { '  (' + ($atualizados -join ', ') + ')' } else { '' }))
     Write-Host ('  Ja em dia:   ' + $emDia.Count + $(if ($emDia.Count) { '  (' + ($emDia -join ', ') + ')' } else { '' }))
     if ($removidos.Count) { Write-Host ('  Retirados:   ' + $removidos.Count + '  (' + ($removidos -join ', ') + ')') }
+    if ($ajustados.Count) { Write-Host ('  Configs:     ' + $ajustados.Count + '  (' + ($ajustados -join ', ') + ')') }
     if ($erros.Count) { Write-Host ('  COM ERRO:    ' + $erros.Count + '  (' + ($erros -join ', ') + ')') -ForegroundColor Red }
 
     if ($man.novidades) {

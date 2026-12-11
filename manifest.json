@@ -83,5 +83,16 @@
       "sha256": "0e249ac11b2f916c5570d9679e188da652fa5664ba9cdb7be5dc9ff69497539c"
     }
   ],
-  "remover": []
+  "remover": [],
+  "configs": [
+    {
+      "nome": "Morph: traco Hostil liberado",
+      "arquivo": "config/morph.toml",
+      "chave": "traitUnlockAdvancements",
+      "tirar": [
+        "traitHostile="
+      ],
+      "mensagem": "Transformado em monstro, os monstros te ignoram sem precisar da conquista (acertar um monstro tira isso por 10 s)."
+    }
+  ]
 }

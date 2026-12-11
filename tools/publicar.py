@@ -63,6 +63,16 @@ TERCEIROS = [
 # Prefixos que os amigos devem tirar (ficam .jar.antigo). Editavel.
 REMOVER = []
 
+# Mudancas de config que o atualizador faz na instancia (tira itens de uma lista do .toml).
+# Ficam no manifesto entre edicoes: o atualizador refaz a conferencia toda vez e nao mexe se ja estiver feito.
+CONFIGS = [
+    # Pedido do Guilherme (11/12/2026): o traco Hostil do Morph deixa de depender da conquista
+    # antarchy:down_with_the_queen. Vale a config de quem hospeda o mundo.
+    {"nome": "Morph: traco Hostil liberado", "arquivo": "config/morph.toml", "chave": "traitUnlockAdvancements",
+     "tirar": ["traitHostile="],
+     "mensagem": "Transformado em monstro, os monstros te ignoram sem precisar da conquista (acertar um monstro tira isso por 10 s)."},
+]
+
 
 def sha256(p: Path) -> str:
     h = hashlib.sha256()
@@ -158,7 +168,8 @@ def main():
 
     linhas, aviso = novidades(edicao)
     data = __import__("datetime").date.today().isoformat()
-    manifesto = {"edicao": edicao, "data": data, "novidades": linhas, "mods": mods, "remover": REMOVER}
+    manifesto = {"edicao": edicao, "data": data, "novidades": linhas, "mods": mods, "remover": REMOVER,
+                 "configs": CONFIGS}
     texto = json.dumps(manifesto, ensure_ascii=False, indent=2) + "\n"
 
     print(f"Edicao {edicao} ({tag}), pasta: {pasta}")

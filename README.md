@@ -17,6 +17,7 @@ Da próxima edição, repita só o passo 2 e o 3.
 - Baixa a lista de mods da edição mais nova e confere cada arquivo antes de instalar.
 - O que já está em dia, ele pula.
 - **Não apaga nada.** Os mods antigos viram `.jar.antigo` na mesma pasta (o jogo ignora esses arquivos). Se algo der errado, é só tirar o `.antigo` do nome.
+- Acerta algumas configs do pack quando o Guilherme muda uma regra (hoje: o traço Hostil do Morph não precisa mais de conquista). Antes de mexer, guarda o arquivo original como `.antigo` ao lado.
 - Mostra as novidades da edição no fim.
 
 ## Se der erro
@@ -42,5 +43,6 @@ python tools/publicar.py "C:\Users\sotoa\Downloads\Mods Boogaloo Piculica vX.Y.Z
 - `--so-manifesto` só grava o `manifest.json` local, sem enviar nada.
 - Mods de terceiros (CurseForge/Modrinth) ficam no `manifest.json` com a URL do CDN e o sha256; o script mantém os que já estão lá. Para incluir um novo, acrescente em `TERCEIROS` no `tools/publicar.py`.
 - Para fazer os amigos tirarem um mod, ponha o prefixo em `REMOVER` (ex.: `"croptopia-"`); ele vira `.jar.antigo` lá.
+- Para mudar uma config dos amigos, acrescente em `CONFIGS` no `tools/publicar.py` (arquivo relativo à instância, a chave de uma lista do `.toml` e os prefixos dos itens a tirar). Para valer já, sem edição nova, ponha a mesma entrada em `configs` do `manifest.json` e faça push: o atualizador refaz a conferência a cada rodada e pula o que já está feito. Vale a config de quem hospeda o mundo.
 - O `atualizar.ps1` precisa continuar salvo em UTF-8 **com BOM** (por causa dos acentos no PowerShell 5.1).
 - Teste local sem rede: `.\atualizar.ps1 -Instancia "<pasta>" -Manifesto "<manifest.json local>"` (as URLs do manifesto podem ser `file:///...`).
