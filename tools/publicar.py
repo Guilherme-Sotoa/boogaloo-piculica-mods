@@ -93,6 +93,10 @@ CONFIGS = [
     {"nome": "Morph: traco Hostil liberado", "arquivo": "config/morph.toml", "chave": "traitUnlockAdvancements",
      "tirar": ["traitHostile="],
      "mensagem": "Transformado em monstro, os monstros te ignoram sem precisar da conquista (acertar um monstro tira isso por 10 s)."},
+    # Pedido do Guilherme (11/12/2026): tirar os chapeus dos bichos (mod Hats). Vale a config de quem hospeda.
+    {"nome": "Hats: bichos sem chapeu", "arquivo": "config/hats-common.toml", "chave": "mobHatSpawnChance",
+     "definir": "0.0",
+     "mensagem": "Bichos novos nascem sem chapeu (os que ja tem continuam com o dele)."},
 ]
 
 

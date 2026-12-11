@@ -76,6 +76,27 @@ function TirarDaLista($arquivo, $chave, $prefixos) {
     return ,$tirados
 }
 
+# Troca o valor de uma chave simples de um .toml de config (ex.: mobHatSpawnChance = 0.6 -> 0.0).
+# So mexe na primeira linha "chave = valor"; guarda o original como "<arquivo>.antigo" antes de gravar.
+# Devolve: 'ausente', 'sem-chave', 'em-dia' ou o valor antigo.
+function DefinirValor($arquivo, $chave, $valor) {
+    if (-not (Test-Path -LiteralPath $arquivo)) { return 'ausente' }
+    $utf8 = New-Object Text.UTF8Encoding $false
+    $texto = [IO.File]::ReadAllText($arquivo, $utf8)
+    $padrao = '(?m)^([ \t]*' + [Regex]::Escape($chave) + '[ \t]*=[ \t]*)([^\r\n#]*?)([ \t]*(#[^\r\n]*)?)(?=\r?$)'
+    $m = [Regex]::Match($texto, $padrao)
+    if (-not $m.Success) { return 'sem-chave' }
+    $antes = $m.Groups[2].Value.Trim()
+    if ($antes -eq $valor) { return 'em-dia' }
+    $novo = $texto.Substring(0, $m.Groups[2].Index) + $valor + $texto.Substring($m.Groups[2].Index + $m.Groups[2].Length)
+    $copia = $arquivo + '.antigo'
+    $n = 2
+    while (Test-Path -LiteralPath $copia) { $copia = $arquivo + '.antigo' + $n; $n++ }
+    Copy-Item -LiteralPath $arquivo -Destination $copia
+    [IO.File]::WriteAllText($arquivo, $novo, $utf8)
+    return ('era ' + $antes)
+}
+
 Write-Host '=============================================' -ForegroundColor Cyan
 Write-Host '  Atualizador dos mods do Boogaloo Piculica' -ForegroundColor Cyan
 Write-Host '=============================================' -ForegroundColor Cyan
@@ -211,12 +232,14 @@ try {
         foreach ($c in $man.configs) {
             $nome = $c.nome
             try {
-                $r = TirarDaLista (Join-Path $raizInst $c.arquivo) $c.chave @($c.tirar)
+                if ($null -ne $c.definir) { $r = DefinirValor (Join-Path $raizInst $c.arquivo) $c.chave ([string]$c.definir) }
+                else { $r = TirarDaLista (Join-Path $raizInst $c.arquivo) $c.chave @($c.tirar) }
                 if ($r -is [string] -and $r -eq 'ausente') { Aviso ($nome + ': ' + $c.arquivo + ' nao existe nesta instalacao, nada a fazer') }
                 elseif ($r -is [string] -and $r -eq 'sem-chave') { Aviso ($nome + ': nao achei ' + $c.chave + ' em ' + $c.arquivo + ', nada mexido') }
                 elseif ($r -is [string] -and $r -eq 'em-dia') { Ok ($nome + ': ja em dia') }
                 else {
-                    Ok ($nome + ': feito (tirado ' + (@($r) -join ', ') + '; copia do original: ' + (Split-Path $c.arquivo -Leaf) + '.antigo)')
+                    if ($null -ne $c.definir) { Ok ($nome + ': feito (' + $c.chave + ' = ' + $c.definir + ', ' + $r + '; copia do original: ' + (Split-Path $c.arquivo -Leaf) + '.antigo)') }
+                    else { Ok ($nome + ': feito (tirado ' + (@($r) -join ', ') + '; copia do original: ' + (Split-Path $c.arquivo -Leaf) + '.antigo)') }
                     if ($c.mensagem) { Write-Host ('       ' + $c.mensagem) }
                     $ajustados += $nome
                 }
