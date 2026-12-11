@@ -1,37 +1,46 @@
 {
-  "edicao": "1.2.8",
+  "edicao": "1.2.9",
   "data": "2026-12-11",
   "novidades": [
-    "Estações: a planta velha (cenoura, batata e outras que passaram do prazo) agora mostra na dica em que estações dá para plantar."
+    "Caixa de Gelo: a dica da comida lá dentro diz que está no gelo (4x mais devagar) e conta os dias nesse ritmo.",
+    "Farmer's Delight: o Repolho virou Alface (as receitas aceitam Alface; repolho guardado vira Alface na bancada).",
+    "Farmer's Delight: arroz e muda de tomate seguem os dias, a rega e a qualidade do Plantio; nossas hortaliças valem como vegetal.",
+    "Plantas selvagens (as nossas e as do Farmer's, como o arroz) um pouco mais comuns, e agora nascem também em lugares já explorados.",
+    "Estações mais curtas: cada estação dura 14 dias (antes 28). Em mundo antigo, acerte com /estacoes definir.",
+    "Morph: monstros ignoram quem virou qualquer bicho, não só monstro (menos chefes; bater num monstro tira isso por 10 s).",
+    "Mod novo, Butcher's Delight Foods: vaca, porco, ovelha, cabra, lhama e hoglin soltam cortes de carne.",
+    "Os cortes estragam como carne; só os assados contam no Diário de Sabores.",
+    "Ovelha que morre sem jogador (lava, queda, fazenda) volta a dar carneiro.",
+    "Raça Sylvan: não fere animais (nem de longe nem com magia), mas pode se defender de um que a ataque."
   ],
   "mods": [
     {
       "nome": "Plantio",
-      "arquivo": "plantio-1.1.1.jar",
+      "arquivo": "plantio-1.2.0.jar",
       "prefixo": "plantio-",
-      "url": "https://github.com/Guilherme-Sotoa/boogaloo-piculica-mods/releases/download/v1.2.8/plantio-1.1.1.jar",
-      "sha256": "680fa465fc0ac562f0755c4e588dfad808c9502e55033b3845ece994c3003646"
+      "url": "https://github.com/Guilherme-Sotoa/boogaloo-piculica-mods/releases/download/v1.2.9/plantio-1.2.0.jar",
+      "sha256": "ff1c99066e0c17871f5a9f4babd3d5f3f9490a33f11755284247648311b97828"
     },
     {
       "nome": "Estacoes",
-      "arquivo": "estacoes-1.0.4.jar",
+      "arquivo": "estacoes-1.0.5.jar",
       "prefixo": "estacoes-",
-      "url": "https://github.com/Guilherme-Sotoa/boogaloo-piculica-mods/releases/download/v1.2.8/estacoes-1.0.4.jar",
-      "sha256": "f323dfb56dccc837f7c499946c8272a2b5f5dbcf1482eb2503ebb6dfed0c8b5f"
+      "url": "https://github.com/Guilherme-Sotoa/boogaloo-piculica-mods/releases/download/v1.2.9/estacoes-1.0.5.jar",
+      "sha256": "996d2a015af58fd8acc91c9a41db534b105b691e998a53ca95f53d676a56bb97"
     },
     {
       "nome": "Nutricao",
-      "arquivo": "nutricao-1.1.4.jar",
+      "arquivo": "nutricao-1.1.6.jar",
       "prefixo": "nutricao-",
-      "url": "https://github.com/Guilherme-Sotoa/boogaloo-piculica-mods/releases/download/v1.2.8/nutricao-1.1.4.jar",
-      "sha256": "b4799a0fc5457138061983e77f82b95de8c29dbe561428bc7169939fa514fba7"
+      "url": "https://github.com/Guilherme-Sotoa/boogaloo-piculica-mods/releases/download/v1.2.9/nutricao-1.1.6.jar",
+      "sha256": "283a376f5a498f97a52463a5ea710bf3fc1f03112905b85032ff955eb81fb8e1"
     },
     {
       "nome": "Ajustes",
-      "arquivo": "ajustes-1.0.19.jar",
+      "arquivo": "ajustes-1.0.22.jar",
       "prefixo": "ajustes-",
-      "url": "https://github.com/Guilherme-Sotoa/boogaloo-piculica-mods/releases/download/v1.2.8/ajustes-1.0.19.jar",
-      "sha256": "692350df36126814c622b86bed01bede2d0fd764d67c06e3e855ffe046e837f2"
+      "url": "https://github.com/Guilherme-Sotoa/boogaloo-piculica-mods/releases/download/v1.2.9/ajustes-1.0.22.jar",
+      "sha256": "4860917b167f3294b3ec398ee3467e7c64b6dc493ee9c7239a17d573a733e434"
     },
     {
       "nome": "NeoOrigins",
@@ -109,6 +118,13 @@
       "prefixo": "Powah-",
       "url": "https://cdn.modrinth.com/data/KZO4S4DO/versions/1prWLuga/Powah-6.2.10.jar",
       "sha256": "0e604a7356111c1dd44a00ea42fc1aa960d9faeb978261349df1138fcee4d0b4"
+    },
+    {
+      "nome": "Butcher's Delight Foods",
+      "arquivo": "butchersdelightfoods-1.21.1-1.0.4.jar",
+      "prefixo": "butchersdelightfoods-",
+      "url": "https://edge.forgecdn.net/files/8280/201/butchersdelightfoods-1.21.1-1.0.4.jar",
+      "sha256": "f4c8337f4c2ed795deb4f4858cc4c71b80f1d8ee90d6ca0c1d254292fd1523f0"
     }
   ],
   "remover": [],
