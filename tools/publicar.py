@@ -75,15 +75,13 @@ TERCEIROS = [
     {"nome": "Powah", "arquivo": "Powah-6.2.10.jar", "prefixo": "Powah-",
      "url": "https://cdn.modrinth.com/data/KZO4S4DO/versions/1prWLuga/Powah-6.2.10.jar",
      "sha256": "0e604a7356111c1dd44a00ea42fc1aa960d9faeb978261349df1138fcee4d0b4"},
-    # Pedido do Guilherme (11/12/2026): cortes de carne. MIT, so no CurseForge (projeto 1572099, arquivo 8280201).
-    # Nao depende do mod base Butcher's Delight (que nao vai). sha256 conferido no download do CDN.
-    {"nome": "Butcher's Delight Foods", "arquivo": "butchersdelightfoods-1.21.1-1.0.4.jar", "prefixo": "butchersdelightfoods-",
-     "url": "https://edge.forgecdn.net/files/8280/201/butchersdelightfoods-1.21.1-1.0.4.jar",
-     "sha256": "f4c8337f4c2ed795deb4f4858cc4c71b80f1d8ee90d6ca0c1d254292fd1523f0"},
 ]
 
 # Prefixos que os amigos devem tirar (ficam .jar.antigo). Editavel.
-REMOVER = []
+REMOVER = [
+    # Pedido do Guilherme (11/12/2026): Butcher's Delight Foods sai do pack (entrou na 1.2.9).
+    "butchersdelightfoods-",
+]
 
 # Mudancas de config que o atualizador faz na instancia (tira itens de uma lista do .toml).
 # Ficam no manifesto entre edicoes: o atualizador refaz a conferencia toda vez e nao mexe se ja estiver feito.
@@ -186,7 +184,7 @@ def main():
     if MANIFESTO.exists():
         antigo = json.loads(MANIFESTO.read_text(encoding="utf-8"))
         for m in antigo.get("mods", []):
-            if m["prefixo"] not in nossos_pref:
+            if m["prefixo"] not in nossos_pref and m["prefixo"] not in REMOVER:   # o que sai nao volta do manifesto antigo
                 terceiros[m["prefixo"]] = m
     for m in TERCEIROS:
         terceiros[m["prefixo"]] = m
