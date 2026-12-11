@@ -1,39 +1,39 @@
 {
-  "edicao": "1.2.3",
+  "edicao": "1.2.4",
   "data": "2026-12-11",
   "novidades": [
-    "Ícones novos nos buffs de prato e bebida: espadas, picareta, peixe, trevo e asa. A bebida traz o símbolo numa gota.",
-    "Arte nova para a Pipoca Trovão e o Sushi Abissal.",
-    "O buff de Velocidade agora é amarelo (antes azul, parecido com o da Pesca)."
+    "Morph: em monstro ou bicho sem mãos você só come: sem bater ou quebrar com item, sem pôr bloco, sem abrir baú e porta.",
+    "Morph: só dá para se transformar após 5 segundos sem levar nem dar dano. Voltar ao normal é sempre livre.",
+    "Morph: com o traço Hostil, acertar um monstro faz todos poderem te atacar por 10 segundos."
   ],
   "mods": [
     {
       "nome": "Plantio",
       "arquivo": "plantio-1.1.1.jar",
       "prefixo": "plantio-",
-      "url": "https://github.com/Guilherme-Sotoa/boogaloo-piculica-mods/releases/download/v1.2.3/plantio-1.1.1.jar",
+      "url": "https://github.com/Guilherme-Sotoa/boogaloo-piculica-mods/releases/download/v1.2.4/plantio-1.1.1.jar",
       "sha256": "680fa465fc0ac562f0755c4e588dfad808c9502e55033b3845ece994c3003646"
     },
     {
       "nome": "Estacoes",
       "arquivo": "estacoes-1.0.3.jar",
       "prefixo": "estacoes-",
-      "url": "https://github.com/Guilherme-Sotoa/boogaloo-piculica-mods/releases/download/v1.2.3/estacoes-1.0.3.jar",
+      "url": "https://github.com/Guilherme-Sotoa/boogaloo-piculica-mods/releases/download/v1.2.4/estacoes-1.0.3.jar",
       "sha256": "cab37a173478a0d5e48d81abfd32ca60ca921ea0e1dba0377ea4d752852bbfd9"
     },
     {
       "nome": "Nutricao",
       "arquivo": "nutricao-1.1.3.jar",
       "prefixo": "nutricao-",
-      "url": "https://github.com/Guilherme-Sotoa/boogaloo-piculica-mods/releases/download/v1.2.3/nutricao-1.1.3.jar",
+      "url": "https://github.com/Guilherme-Sotoa/boogaloo-piculica-mods/releases/download/v1.2.4/nutricao-1.1.3.jar",
       "sha256": "bb2839680590dbd84fbc22bebd00c1e3a66e5ec522a70ced5b55558e2bfd408b"
     },
     {
       "nome": "Ajustes",
-      "arquivo": "ajustes-1.0.14.jar",
+      "arquivo": "ajustes-1.0.15.jar",
       "prefixo": "ajustes-",
-      "url": "https://github.com/Guilherme-Sotoa/boogaloo-piculica-mods/releases/download/v1.2.3/ajustes-1.0.14.jar",
-      "sha256": "7e48ae79e00689fb0fcd45d17e27377cdc7eec90adc6bd44498dc067356ef3f2"
+      "url": "https://github.com/Guilherme-Sotoa/boogaloo-piculica-mods/releases/download/v1.2.4/ajustes-1.0.15.jar",
+      "sha256": "cda1e7a8ec8d206777e770d3e2f044841a3cf9f27672f192aa15e980e29e5452"
     },
     {
       "nome": "NeoOrigins",
