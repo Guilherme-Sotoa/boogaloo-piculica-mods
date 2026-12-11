@@ -1,46 +1,38 @@
 {
-  "edicao": "1.2.9",
+  "edicao": "1.2.10",
   "data": "2026-12-11",
   "novidades": [
-    "Caixa de Gelo: a dica da comida lá dentro diz que está no gelo (4x mais devagar) e conta os dias nesse ritmo.",
-    "Farmer's Delight: o Repolho virou Alface (as receitas aceitam Alface; repolho guardado vira Alface na bancada).",
-    "Farmer's Delight: arroz e muda de tomate seguem os dias, a rega e a qualidade do Plantio; nossas hortaliças valem como vegetal.",
-    "Plantas selvagens (as nossas e as do Farmer's, como o arroz) um pouco mais comuns, e agora nascem também em lugares já explorados.",
-    "Estações mais curtas: cada estação dura 14 dias (antes 28). Em mundo antigo, acerte com /estacoes definir.",
-    "Morph: monstros ignoram quem virou qualquer bicho, não só monstro (menos chefes; bater num monstro tira isso por 10 s).",
-    "Mod novo, Butcher's Delight Foods: vaca, porco, ovelha, cabra, lhama e hoglin soltam cortes de carne.",
-    "Os cortes estragam como carne; só os assados contam no Diário de Sabores.",
-    "Ovelha que morre sem jogador (lava, queda, fazenda) volta a dar carneiro.",
-    "Raça Sylvan: não fere animais (nem de longe nem com magia), mas pode se defender de um que a ataque."
+    "AFK sozinho: quem fica 30 segundos parado entra no AFK sem digitar /afk (regra ajustesAfkAutomatico; 0 desliga).",
+    "No AFK nada te tira do lugar: água, bichos, explosões e gravidade. Andar, pular ou virar a câmera sai do AFK."
   ],
   "mods": [
     {
       "nome": "Plantio",
       "arquivo": "plantio-1.2.0.jar",
       "prefixo": "plantio-",
-      "url": "https://github.com/Guilherme-Sotoa/boogaloo-piculica-mods/releases/download/v1.2.9/plantio-1.2.0.jar",
+      "url": "https://github.com/Guilherme-Sotoa/boogaloo-piculica-mods/releases/download/v1.2.10/plantio-1.2.0.jar",
       "sha256": "ff1c99066e0c17871f5a9f4babd3d5f3f9490a33f11755284247648311b97828"
     },
     {
       "nome": "Estacoes",
       "arquivo": "estacoes-1.0.5.jar",
       "prefixo": "estacoes-",
-      "url": "https://github.com/Guilherme-Sotoa/boogaloo-piculica-mods/releases/download/v1.2.9/estacoes-1.0.5.jar",
+      "url": "https://github.com/Guilherme-Sotoa/boogaloo-piculica-mods/releases/download/v1.2.10/estacoes-1.0.5.jar",
       "sha256": "996d2a015af58fd8acc91c9a41db534b105b691e998a53ca95f53d676a56bb97"
     },
     {
       "nome": "Nutricao",
       "arquivo": "nutricao-1.1.6.jar",
       "prefixo": "nutricao-",
-      "url": "https://github.com/Guilherme-Sotoa/boogaloo-piculica-mods/releases/download/v1.2.9/nutricao-1.1.6.jar",
+      "url": "https://github.com/Guilherme-Sotoa/boogaloo-piculica-mods/releases/download/v1.2.10/nutricao-1.1.6.jar",
       "sha256": "283a376f5a498f97a52463a5ea710bf3fc1f03112905b85032ff955eb81fb8e1"
     },
     {
       "nome": "Ajustes",
-      "arquivo": "ajustes-1.0.22.jar",
+      "arquivo": "ajustes-1.0.23.jar",
       "prefixo": "ajustes-",
-      "url": "https://github.com/Guilherme-Sotoa/boogaloo-piculica-mods/releases/download/v1.2.9/ajustes-1.0.22.jar",
-      "sha256": "4860917b167f3294b3ec398ee3467e7c64b6dc493ee9c7239a17d573a733e434"
+      "url": "https://github.com/Guilherme-Sotoa/boogaloo-piculica-mods/releases/download/v1.2.10/ajustes-1.0.23.jar",
+      "sha256": "13e6489da336aa96eba714466b6d41a6c235c14cff78396aa22a690d4795d168"
     },
     {
       "nome": "NeoOrigins",
