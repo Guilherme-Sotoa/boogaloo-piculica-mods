@@ -1,38 +1,38 @@
 {
-  "edicao": "1.2.10",
+  "edicao": "1.2.11",
   "data": "2026-12-11",
   "novidades": [
-    "AFK sozinho: quem fica 30 segundos parado entra no AFK sem digitar /afk (regra ajustesAfkAutomatico; 0 desliga).",
-    "No AFK nada te tira do lugar: água, bichos, explosões e gravidade. Andar, pular ou virar a câmera sai do AFK."
+    "Iceman: aperte X duas vezes seguidas para ligar ou desligar o caminhar no gelo (a água não congela). Tecla em Controles.",
+    "Saiu o Butcher's Delight Foods: os animais voltam a soltar a carne de sempre e os cortes somem do jogo."
   ],
   "mods": [
     {
       "nome": "Plantio",
       "arquivo": "plantio-1.2.0.jar",
       "prefixo": "plantio-",
-      "url": "https://github.com/Guilherme-Sotoa/boogaloo-piculica-mods/releases/download/v1.2.10/plantio-1.2.0.jar",
+      "url": "https://github.com/Guilherme-Sotoa/boogaloo-piculica-mods/releases/download/v1.2.11/plantio-1.2.0.jar",
       "sha256": "ff1c99066e0c17871f5a9f4babd3d5f3f9490a33f11755284247648311b97828"
     },
     {
       "nome": "Estacoes",
       "arquivo": "estacoes-1.0.5.jar",
       "prefixo": "estacoes-",
-      "url": "https://github.com/Guilherme-Sotoa/boogaloo-piculica-mods/releases/download/v1.2.10/estacoes-1.0.5.jar",
+      "url": "https://github.com/Guilherme-Sotoa/boogaloo-piculica-mods/releases/download/v1.2.11/estacoes-1.0.5.jar",
       "sha256": "996d2a015af58fd8acc91c9a41db534b105b691e998a53ca95f53d676a56bb97"
     },
     {
       "nome": "Nutricao",
-      "arquivo": "nutricao-1.1.6.jar",
+      "arquivo": "nutricao-1.1.7.jar",
       "prefixo": "nutricao-",
-      "url": "https://github.com/Guilherme-Sotoa/boogaloo-piculica-mods/releases/download/v1.2.10/nutricao-1.1.6.jar",
-      "sha256": "283a376f5a498f97a52463a5ea710bf3fc1f03112905b85032ff955eb81fb8e1"
+      "url": "https://github.com/Guilherme-Sotoa/boogaloo-piculica-mods/releases/download/v1.2.11/nutricao-1.1.7.jar",
+      "sha256": "dbe3fc82ff27c6f7a4e8136ebd63b05dd3486f40efbeb9b45e5cc2341d2127eb"
     },
     {
       "nome": "Ajustes",
-      "arquivo": "ajustes-1.0.23.jar",
+      "arquivo": "ajustes-1.0.26.jar",
       "prefixo": "ajustes-",
-      "url": "https://github.com/Guilherme-Sotoa/boogaloo-piculica-mods/releases/download/v1.2.10/ajustes-1.0.23.jar",
-      "sha256": "13e6489da336aa96eba714466b6d41a6c235c14cff78396aa22a690d4795d168"
+      "url": "https://github.com/Guilherme-Sotoa/boogaloo-piculica-mods/releases/download/v1.2.11/ajustes-1.0.26.jar",
+      "sha256": "de29471c2bca6df68400e8efbcde64400b26d9f2f530df28b8035acfea0307cf"
     },
     {
       "nome": "NeoOrigins",
@@ -110,16 +110,11 @@
       "prefixo": "Powah-",
       "url": "https://cdn.modrinth.com/data/KZO4S4DO/versions/1prWLuga/Powah-6.2.10.jar",
       "sha256": "0e604a7356111c1dd44a00ea42fc1aa960d9faeb978261349df1138fcee4d0b4"
-    },
-    {
-      "nome": "Butcher's Delight Foods",
-      "arquivo": "butchersdelightfoods-1.21.1-1.0.4.jar",
-      "prefixo": "butchersdelightfoods-",
-      "url": "https://edge.forgecdn.net/files/8280/201/butchersdelightfoods-1.21.1-1.0.4.jar",
-      "sha256": "f4c8337f4c2ed795deb4f4858cc4c71b80f1d8ee90d6ca0c1d254292fd1523f0"
     }
   ],
-  "remover": [],
+  "remover": [
+    "butchersdelightfoods-"
+  ],
   "configs": [
     {
       "nome": "Morph: traco Hostil liberado",
