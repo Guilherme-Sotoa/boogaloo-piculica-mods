@@ -63,6 +63,18 @@ TERCEIROS = [
     {"nome": "Farmer's Delight", "arquivo": "FarmersDelight-1.21.1-1.3.4.jar", "prefixo": "FarmersDelight-",
      "url": "https://cdn.modrinth.com/data/R2OftAxM/versions/XTVZDOol/FarmersDelight-1.21.1-1.3.4.jar",
      "sha256": "139ad7696462c89c03eea463f805abffa552526c5dadaadae221dd9624cb197c"},
+    # Pedido do Guilherme (11/12/2026): AE2 e Powah no lugar do Refined Storage (o RS fica, escondido pelo
+    # Ajustes, porque o Boogaloo Core exige ele). GuideMe e o livro-guia que o AE2 e o Powah exigem.
+    # Mesmos jars do FTB StoneBlock 4; o Modrinth achou pelo sha1, entao sao os mesmos arquivos.
+    {"nome": "Applied Energistics 2", "arquivo": "appliedenergistics2-19.2.20.jar", "prefixo": "appliedenergistics2-",
+     "url": "https://cdn.modrinth.com/data/XxWD5pD3/versions/7Ac6mXbf/appliedenergistics2-19.2.20.jar",
+     "sha256": "219cbf2b3e677567d843ddeea568eda75db35dea545b04b7b904c8587c264077"},
+    {"nome": "GuideMe", "arquivo": "guideme-21.1.22.jar", "prefixo": "guideme-",
+     "url": "https://cdn.modrinth.com/data/Ck4E7v7R/versions/QeYKsstN/guideme-21.1.22.jar",
+     "sha256": "108337ff98c706b18ed2fbec077b3337ba72c08f8b46a273534886280e89ef0d"},
+    {"nome": "Powah", "arquivo": "Powah-6.2.10.jar", "prefixo": "Powah-",
+     "url": "https://cdn.modrinth.com/data/KZO4S4DO/versions/1prWLuga/Powah-6.2.10.jar",
+     "sha256": "0e604a7356111c1dd44a00ea42fc1aa960d9faeb978261349df1138fcee4d0b4"},
 ]
 
 # Prefixos que os amigos devem tirar (ficam .jar.antigo). Editavel.
