@@ -1,37 +1,39 @@
 {
-  "edicao": "1.2.5",
+  "edicao": "1.2.6",
   "data": "2026-12-11",
   "novidades": [
-    "Fome um pouco mais leve: agora cai 15% mais rápido que no jogo normal (antes 20%)."
+    "Morph: ao virar bicho, trocar de bicho ou voltar a humano, a vida fica na mesma proporção (meia vida continua meia vida).",
+    "Morph: em monstro ou bicho sem mãos as armas do Scorched Guns não atiram.",
+    "Morph: o traço Hostil (monstros ignoram quem virou monstro) não precisa mais de conquista."
   ],
   "mods": [
     {
       "nome": "Plantio",
       "arquivo": "plantio-1.1.1.jar",
       "prefixo": "plantio-",
-      "url": "https://github.com/Guilherme-Sotoa/boogaloo-piculica-mods/releases/download/v1.2.5/plantio-1.1.1.jar",
+      "url": "https://github.com/Guilherme-Sotoa/boogaloo-piculica-mods/releases/download/v1.2.6/plantio-1.1.1.jar",
       "sha256": "680fa465fc0ac562f0755c4e588dfad808c9502e55033b3845ece994c3003646"
     },
     {
       "nome": "Estacoes",
       "arquivo": "estacoes-1.0.3.jar",
       "prefixo": "estacoes-",
-      "url": "https://github.com/Guilherme-Sotoa/boogaloo-piculica-mods/releases/download/v1.2.5/estacoes-1.0.3.jar",
+      "url": "https://github.com/Guilherme-Sotoa/boogaloo-piculica-mods/releases/download/v1.2.6/estacoes-1.0.3.jar",
       "sha256": "cab37a173478a0d5e48d81abfd32ca60ca921ea0e1dba0377ea4d752852bbfd9"
     },
     {
       "nome": "Nutricao",
       "arquivo": "nutricao-1.1.4.jar",
       "prefixo": "nutricao-",
-      "url": "https://github.com/Guilherme-Sotoa/boogaloo-piculica-mods/releases/download/v1.2.5/nutricao-1.1.4.jar",
+      "url": "https://github.com/Guilherme-Sotoa/boogaloo-piculica-mods/releases/download/v1.2.6/nutricao-1.1.4.jar",
       "sha256": "b4799a0fc5457138061983e77f82b95de8c29dbe561428bc7169939fa514fba7"
     },
     {
       "nome": "Ajustes",
-      "arquivo": "ajustes-1.0.16.jar",
+      "arquivo": "ajustes-1.0.17.jar",
       "prefixo": "ajustes-",
-      "url": "https://github.com/Guilherme-Sotoa/boogaloo-piculica-mods/releases/download/v1.2.5/ajustes-1.0.16.jar",
-      "sha256": "850ce37ceab2ce26b6ead9a29b28028378d5b017d2a9df903381845b159e77b3"
+      "url": "https://github.com/Guilherme-Sotoa/boogaloo-piculica-mods/releases/download/v1.2.6/ajustes-1.0.17.jar",
+      "sha256": "e7cc8fb37e0acf549e0284757fa5ccc983bebf10983b763ab935d872c0a6804e"
     },
     {
       "nome": "NeoOrigins",
