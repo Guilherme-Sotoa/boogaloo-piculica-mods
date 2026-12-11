@@ -1,39 +1,37 @@
 {
-  "edicao": "1.2.7",
+  "edicao": "1.2.8",
   "data": "2026-12-11",
   "novidades": [
-    "Monster Tamer: sacrificar (F6 duas vezes ou /sacrificar) pega os bichos a qualquer distância, até em outra dimensão.",
-    "Armazenamento: entram o Applied Energistics 2 e o Powah (energia).",
-    "O Refined Storage sai das receitas e do EMI (o quartzo enriquecido fica). O que você já tem do RS continua funcionando."
+    "Estações: a planta velha (cenoura, batata e outras que passaram do prazo) agora mostra na dica em que estações dá para plantar."
   ],
   "mods": [
     {
       "nome": "Plantio",
       "arquivo": "plantio-1.1.1.jar",
       "prefixo": "plantio-",
-      "url": "https://github.com/Guilherme-Sotoa/boogaloo-piculica-mods/releases/download/v1.2.7/plantio-1.1.1.jar",
+      "url": "https://github.com/Guilherme-Sotoa/boogaloo-piculica-mods/releases/download/v1.2.8/plantio-1.1.1.jar",
       "sha256": "680fa465fc0ac562f0755c4e588dfad808c9502e55033b3845ece994c3003646"
     },
     {
       "nome": "Estacoes",
-      "arquivo": "estacoes-1.0.3.jar",
+      "arquivo": "estacoes-1.0.4.jar",
       "prefixo": "estacoes-",
-      "url": "https://github.com/Guilherme-Sotoa/boogaloo-piculica-mods/releases/download/v1.2.7/estacoes-1.0.3.jar",
-      "sha256": "cab37a173478a0d5e48d81abfd32ca60ca921ea0e1dba0377ea4d752852bbfd9"
+      "url": "https://github.com/Guilherme-Sotoa/boogaloo-piculica-mods/releases/download/v1.2.8/estacoes-1.0.4.jar",
+      "sha256": "f323dfb56dccc837f7c499946c8272a2b5f5dbcf1482eb2503ebb6dfed0c8b5f"
     },
     {
       "nome": "Nutricao",
       "arquivo": "nutricao-1.1.4.jar",
       "prefixo": "nutricao-",
-      "url": "https://github.com/Guilherme-Sotoa/boogaloo-piculica-mods/releases/download/v1.2.7/nutricao-1.1.4.jar",
+      "url": "https://github.com/Guilherme-Sotoa/boogaloo-piculica-mods/releases/download/v1.2.8/nutricao-1.1.4.jar",
       "sha256": "b4799a0fc5457138061983e77f82b95de8c29dbe561428bc7169939fa514fba7"
     },
     {
       "nome": "Ajustes",
-      "arquivo": "ajustes-1.0.18.jar",
+      "arquivo": "ajustes-1.0.19.jar",
       "prefixo": "ajustes-",
-      "url": "https://github.com/Guilherme-Sotoa/boogaloo-piculica-mods/releases/download/v1.2.7/ajustes-1.0.18.jar",
-      "sha256": "29ab4a747f896335cceeb0abe8a635095a995deece3f5c46ac4d53fedb3d2565"
+      "url": "https://github.com/Guilherme-Sotoa/boogaloo-piculica-mods/releases/download/v1.2.8/ajustes-1.0.19.jar",
+      "sha256": "692350df36126814c622b86bed01bede2d0fd764d67c06e3e855ffe046e837f2"
     },
     {
       "nome": "NeoOrigins",
