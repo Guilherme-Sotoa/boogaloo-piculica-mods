@@ -1,0 +1,4 @@
+*.jar
+*.jar.antigo
+__pycache__/
+*.pyc

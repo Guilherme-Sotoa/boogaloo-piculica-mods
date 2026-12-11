@@ -1,0 +1,3 @@
+# o .bat precisa de CRLF e o .ps1 do BOM: o git nao mexe nos bytes deles
+*.bat -text
+*.ps1 -text

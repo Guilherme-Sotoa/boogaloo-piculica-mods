@@ -1,0 +1,89 @@
+{
+  "edicao": "1.2.1",
+  "data": "2026-12-10",
+  "novidades": [
+    "Morph: bicho sem mãos não usa armas. O golpe com arma é recusado e arco, besta e tridente não funcionam.",
+    "Corvos: um jogador por perto afasta o bando. A até 10 blocos de você as plantas não são bicadas.",
+    "Arte nova nos 12 pratos de planta rara (Néctar da Lua, Torta Estrela, Banquete de Magma, Sushi Abissal e os outros)."
+  ],
+  "mods": [
+    {
+      "nome": "Plantio",
+      "arquivo": "plantio-1.1.1.jar",
+      "prefixo": "plantio-",
+      "url": "https://github.com/Guilherme-Sotoa/boogaloo-piculica-mods/releases/download/v1.2.1/plantio-1.1.1.jar",
+      "sha256": "680fa465fc0ac562f0755c4e588dfad808c9502e55033b3845ece994c3003646"
+    },
+    {
+      "nome": "Estacoes",
+      "arquivo": "estacoes-1.0.3.jar",
+      "prefixo": "estacoes-",
+      "url": "https://github.com/Guilherme-Sotoa/boogaloo-piculica-mods/releases/download/v1.2.1/estacoes-1.0.3.jar",
+      "sha256": "cab37a173478a0d5e48d81abfd32ca60ca921ea0e1dba0377ea4d752852bbfd9"
+    },
+    {
+      "nome": "Nutricao",
+      "arquivo": "nutricao-1.1.2.jar",
+      "prefixo": "nutricao-",
+      "url": "https://github.com/Guilherme-Sotoa/boogaloo-piculica-mods/releases/download/v1.2.1/nutricao-1.1.2.jar",
+      "sha256": "af3f69e4c27e192f27473195236bb7309c60798029b4d504eed097a18b788abb"
+    },
+    {
+      "nome": "Ajustes",
+      "arquivo": "ajustes-1.0.12.jar",
+      "prefixo": "ajustes-",
+      "url": "https://github.com/Guilherme-Sotoa/boogaloo-piculica-mods/releases/download/v1.2.1/ajustes-1.0.12.jar",
+      "sha256": "2c04ba2f7f8d56a2e260a1a25de7191c56e6bebf826e884dc004fc225f57f2ee"
+    },
+    {
+      "nome": "NeoOrigins",
+      "arquivo": "neoorigins-2.2.45-1.21.1.jar",
+      "prefixo": "neoorigins-",
+      "url": "https://cdn.modrinth.com/data/RUtQ9kfe/versions/Nay3yhHZ/neoorigins-2.2.45%2B1.21.1.jar",
+      "sha256": "0b18d78d664cf5863b199a617af2a1afa6383a451df2194320c69bf390b0ba61"
+    },
+    {
+      "nome": "Origins: Backgrounds",
+      "arquivo": "Origins-Backgrounds-1.21.1-NeoOrigins-1.0.4.jar",
+      "prefixo": "Origins-Backgrounds-",
+      "url": "https://edge.forgecdn.net/files/9855/380/Origins-Backgrounds-1.21.1-NeoOrigins-1.0.4.jar",
+      "sha256": "0acf2290ba08a04f5a50764f6ef40c364fec69e4168e3cca3390f44819d20bec"
+    },
+    {
+      "nome": "Origins: More Backgrounds",
+      "arquivo": "Origins-More-Backgrounds-1.21.1-NeoOrigins-1.0.4.jar",
+      "prefixo": "Origins-More-Backgrounds-",
+      "url": "https://edge.forgecdn.net/files/8875/590/Origins-More-Backgrounds-1.21.1-NeoOrigins-1.0.4.jar",
+      "sha256": "0d21c5481bd3eed14b1c3db0c1533b807533b1552c6776e79c5e7a8151887012"
+    },
+    {
+      "nome": "Origins: Classes Extended",
+      "arquivo": "Origins-Classes-Ex-1.21.1-NeoOrigins-1.0.1.jar",
+      "prefixo": "Origins-Classes-Ex-",
+      "url": "https://edge.forgecdn.net/files/8393/343/Origins-Classes-Ex-1.21.1-NeoOrigins-1.0.1.jar",
+      "sha256": "88dd5aa802c9e8fadb90c44e47555e0e245c1a611233ee5f77eddaf42054a024"
+    },
+    {
+      "nome": "Origins Classes+",
+      "arquivo": "origins_classes_plus_for_neoorigins-0.0.2-1.21.1.jar",
+      "prefixo": "origins_classes_plus_for_neoorigins-",
+      "url": "https://edge.forgecdn.net/files/10015/441/origins_classes_plus_for_neoorigins-0.0.2-1.21.1.jar",
+      "sha256": "9b5cb28f2f9cb31d0c7721ffade076c7849761722a41f906ec2525828b17e02e"
+    },
+    {
+      "nome": "EMI Ores",
+      "arquivo": "emi_ores-1.3+1.21.1+neoforge.jar",
+      "prefixo": "emi_ores-",
+      "url": "https://cdn.modrinth.com/data/sG4TqDb8/versions/V2MXZKsX/emi_ores-1.3%2B1.21.1%2Bneoforge.jar",
+      "sha256": "079e92666e61d0c15671f73f89191d6e5b71f4b70c6abbf97be273bd76a1ce52"
+    },
+    {
+      "nome": "Nature's Compass",
+      "arquivo": "NaturesCompass-1.21.1-3.4.0-neoforge.jar",
+      "prefixo": "NaturesCompass-",
+      "url": "https://cdn.modrinth.com/data/fPetb5Kh/versions/nFniEtJV/NaturesCompass-1.21.1-3.4.0-neoforge.jar",
+      "sha256": "0e249ac11b2f916c5570d9679e188da652fa5664ba9cdb7be5dc9ff69497539c"
+    }
+  ],
+  "remover": []
+}
