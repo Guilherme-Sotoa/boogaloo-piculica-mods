@@ -75,12 +75,22 @@ TERCEIROS = [
     {"nome": "Powah", "arquivo": "Powah-6.2.10.jar", "prefixo": "Powah-",
      "url": "https://cdn.modrinth.com/data/KZO4S4DO/versions/1prWLuga/Powah-6.2.10.jar",
      "sha256": "0e604a7356111c1dd44a00ea42fc1aa960d9faeb978261349df1138fcee4d0b4"},
+    # Pedido do Guilherme (11/12/2026): Sophisticated Backpacks no lugar da Traveler's Backpack (o Ajustes faz
+    # os nomes da Traveler's nos dados do pack apontarem para ela). Do Modrinth, sha512 conferido no download.
+    {"nome": "Sophisticated Core", "arquivo": "sophisticatedcore-1.21.1-1.5.49.2524.jar", "prefixo": "sophisticatedcore-",
+     "url": "https://cdn.modrinth.com/data/nmoqTijg/versions/SK3rLYCp/sophisticatedcore-1.21.1-1.5.49.2524.jar",
+     "sha256": "cdaa3d6e62ed490c3ae8ec517cb4f1cd194d2d5b2bdb0e1cfc9c7ae69a027688"},
+    {"nome": "Sophisticated Backpacks", "arquivo": "sophisticatedbackpacks-1.21.1-3.26.27.2292.jar", "prefixo": "sophisticatedbackpacks-",
+     "url": "https://cdn.modrinth.com/data/TyCTlI4b/versions/vhkbiwCN/sophisticatedbackpacks-1.21.1-3.26.27.2292.jar",
+     "sha256": "3d5d0bc3912b3a340431fbee6540152a73f78d17c5e32b3f2e717e3a0d743988"},
 ]
 
 # Prefixos que os amigos devem tirar (ficam .jar.antigo). Editavel.
 REMOVER = [
     # Pedido do Guilherme (11/12/2026): Butcher's Delight Foods sai do pack (entrou na 1.2.9).
     "butchersdelightfoods-",
+    # Pedido do Guilherme (11/12/2026): Traveler's Backpack sai; entra a Sophisticated Backpacks.
+    "travelersbackpack-",
 ]
 
 # Mudancas de config que o atualizador faz na instancia (tira itens de uma lista do .toml).
