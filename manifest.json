@@ -1,38 +1,42 @@
 {
-  "edicao": "1.2.11",
+  "edicao": "1.2.12",
   "data": "2026-12-11",
   "novidades": [
-    "Iceman: aperte X duas vezes seguidas para ligar ou desligar o caminhar no gelo (a água não congela). Tecla em Controles.",
-    "Saiu o Butcher's Delight Foods: os animais voltam a soltar a carne de sempre e os cortes somem do jogo."
+    "Mochilas: saiu a Traveler's Backpack, entrou a Sophisticated Backpacks. Mochila velha some com o que tem dentro.",
+    "Baús, tarefas do AntOS, loja Antazon e Lucky Block que davam Traveler's agora dão mochila e melhoramentos da Sophisticated.",
+    "Conserto: a 1.2.11 não abria (o Nutrição pedia o Plantio 1.2.1). Agora vai o Plantio 1.2.1.",
+    "Bagas brilhantes plantadas no teto: o cipó desce 1 bloco por dia até 6 e cada bloco dá baga em 4 dias.",
+    "A baga do cipó plantado volta 2 dias depois de colhida, com qualidade. A enxada colhe o cipó inteiro.",
+    "Almanaque: abóbora, bagas brilhantes, cebola, tomate e arroz ganharam ficha no catálogo de plantas, com a estação."
   ],
   "mods": [
     {
       "nome": "Plantio",
-      "arquivo": "plantio-1.2.0.jar",
+      "arquivo": "plantio-1.2.1.jar",
       "prefixo": "plantio-",
-      "url": "https://github.com/Guilherme-Sotoa/boogaloo-piculica-mods/releases/download/v1.2.11/plantio-1.2.0.jar",
-      "sha256": "ff1c99066e0c17871f5a9f4babd3d5f3f9490a33f11755284247648311b97828"
+      "url": "https://github.com/Guilherme-Sotoa/boogaloo-piculica-mods/releases/download/v1.2.12/plantio-1.2.1.jar",
+      "sha256": "fc5d31829fdd2974293efeb7f7493718ce105870048aa91f45dba8ab2151b7ab"
     },
     {
       "nome": "Estacoes",
-      "arquivo": "estacoes-1.0.5.jar",
+      "arquivo": "estacoes-1.0.6.jar",
       "prefixo": "estacoes-",
-      "url": "https://github.com/Guilherme-Sotoa/boogaloo-piculica-mods/releases/download/v1.2.11/estacoes-1.0.5.jar",
-      "sha256": "996d2a015af58fd8acc91c9a41db534b105b691e998a53ca95f53d676a56bb97"
+      "url": "https://github.com/Guilherme-Sotoa/boogaloo-piculica-mods/releases/download/v1.2.12/estacoes-1.0.6.jar",
+      "sha256": "f3e07b2aa614b9073bb391d8e4c2e525bd0f4e6ae680efb5aec97a3962f4400e"
     },
     {
       "nome": "Nutricao",
       "arquivo": "nutricao-1.1.7.jar",
       "prefixo": "nutricao-",
-      "url": "https://github.com/Guilherme-Sotoa/boogaloo-piculica-mods/releases/download/v1.2.11/nutricao-1.1.7.jar",
+      "url": "https://github.com/Guilherme-Sotoa/boogaloo-piculica-mods/releases/download/v1.2.12/nutricao-1.1.7.jar",
       "sha256": "dbe3fc82ff27c6f7a4e8136ebd63b05dd3486f40efbeb9b45e5cc2341d2127eb"
     },
     {
       "nome": "Ajustes",
-      "arquivo": "ajustes-1.0.26.jar",
+      "arquivo": "ajustes-1.0.28.jar",
       "prefixo": "ajustes-",
-      "url": "https://github.com/Guilherme-Sotoa/boogaloo-piculica-mods/releases/download/v1.2.11/ajustes-1.0.26.jar",
-      "sha256": "de29471c2bca6df68400e8efbcde64400b26d9f2f530df28b8035acfea0307cf"
+      "url": "https://github.com/Guilherme-Sotoa/boogaloo-piculica-mods/releases/download/v1.2.12/ajustes-1.0.28.jar",
+      "sha256": "e1accb6230e1d7329a13ce4807794cb9b7c82f6239528d5a47a44a27b82ea367"
     },
     {
       "nome": "NeoOrigins",
@@ -110,10 +114,25 @@
       "prefixo": "Powah-",
       "url": "https://cdn.modrinth.com/data/KZO4S4DO/versions/1prWLuga/Powah-6.2.10.jar",
       "sha256": "0e604a7356111c1dd44a00ea42fc1aa960d9faeb978261349df1138fcee4d0b4"
+    },
+    {
+      "nome": "Sophisticated Core",
+      "arquivo": "sophisticatedcore-1.21.1-1.5.49.2524.jar",
+      "prefixo": "sophisticatedcore-",
+      "url": "https://cdn.modrinth.com/data/nmoqTijg/versions/SK3rLYCp/sophisticatedcore-1.21.1-1.5.49.2524.jar",
+      "sha256": "cdaa3d6e62ed490c3ae8ec517cb4f1cd194d2d5b2bdb0e1cfc9c7ae69a027688"
+    },
+    {
+      "nome": "Sophisticated Backpacks",
+      "arquivo": "sophisticatedbackpacks-1.21.1-3.26.27.2292.jar",
+      "prefixo": "sophisticatedbackpacks-",
+      "url": "https://cdn.modrinth.com/data/TyCTlI4b/versions/vhkbiwCN/sophisticatedbackpacks-1.21.1-3.26.27.2292.jar",
+      "sha256": "3d5d0bc3912b3a340431fbee6540152a73f78d17c5e32b3f2e717e3a0d743988"
     }
   ],
   "remover": [
-    "butchersdelightfoods-"
+    "butchersdelightfoods-",
+    "travelersbackpack-"
   ],
   "configs": [
     {
